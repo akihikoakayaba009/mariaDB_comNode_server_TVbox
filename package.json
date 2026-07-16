@@ -1,0 +1,17 @@
+{
+  "name": "loja-node",
+  "version": "1.0.0",
+  "description": "API básica para loja com Node.js, Express e MariaDB",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.0",
+    "jsonwebtoken": "^9.0.1",
+    "mariadb": "^3.5.3"
+  }
+}
